@@ -1,5 +1,8 @@
 // Time : 1 : 00 : 00 -> Part 1
 
+
+// LeetCode 1
+
 import java.util.Arrays;
 import java.util.HashMap;
 import java.util.Map;
